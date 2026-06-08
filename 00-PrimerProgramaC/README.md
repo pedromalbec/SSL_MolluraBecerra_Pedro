@@ -1,1 +1,3 @@
-Este texto pertenece al archivo README dentro del subdirectorio de mi primer programa en C, lenguaje con el cual iremos estudiando en nuestra cursada
+# TP0
+## Primer Programa en C
+"Hola Mundo"
